@@ -1,0 +1,20 @@
+-- 3.3B
+8:
+qmatmult:809 - kmatmul:335 - vmatmul:584 - ropeq:43
+ - ropek:9 - allqhead:768 - finalmatmul:1226 - residual:276
+ - ffnfc:2381 - ffnup:5024 - swiglu:222 - ffnout:4080
+ - resconnection:0 - classifierlogits:1131
+
+Max memory used (RSS): 6.10 GB
+Prompt processing (prefill):   15 tokens in   2.045 s (7.334963 token/s)
+Token generation  (decode):    63 tokens in  11.887 s (5.299907 token/s)
+
+16:
+qmatmult:894 - kmatmul:293 - vmatmul:670 - ropeq:25
+ - ropek:14 - allqhead:1374 - finalmatmul:1293 - residual:253
+ - ffnfc:2119 - ffnup:4415 - swiglu:407 - ffnout:4180
+ - resconnection:0 - classifierlogits:1157
+
+Max memory used (RSS): 6.10 GB
+Prompt processing (prefill):   15 tokens in   2.046 s (7.331378 token/s)
+Token generation  (decode):    63 tokens in  12.491 s (5.043631 token/s)

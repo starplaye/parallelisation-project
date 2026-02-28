@@ -1,0 +1,26 @@
+1:
+qmatmult:343 - kmatmul:98 - vmatmul:94 - ropeq:3
+ - ropek:1 - allqhead:102 - finalmatmul:333 - residual:18
+ - ffnfc:1534 - ffnup:1531 - swiglu:133 - ffnout:1600
+ - resconnection:0 - classifierlogits:1404
+
+
+
+8:
+qmatmult:210 - kmatmul:78 - vmatmul:121 - ropeq:48
+ - ropek:2 - allqhead:92 - finalmatmul:456 - residual:77
+ - ffnfc:927 - ffnup:2023 - swiglu:129 - ffnout:1034
+ - resconnection:0 - classifierlogits:799
+
+
+16:
+qmatmult:234 - kmatmul:74 - vmatmul:124 - ropeq:51
+ - ropek:3 - allqhead:779 - finalmatmul:469 - residual:150
+ - ffnfc:916 - ffnup:2085 - swiglu:219 - ffnout:1130
+ - resconnection:0 - classifierlogits:832
+ 
+ 8:
+qmatmult:247 - kmatmul:73 - vmatmul:130 - ropeq:31
+ - ropek:2 - allqhead:252 - finalmatmul:436 - residual:96
+ - ffnfc:1053 - ffnup:2218 - swiglu:150 - ffnout:1090
+ - resconnection:0 - classifierlogits:863

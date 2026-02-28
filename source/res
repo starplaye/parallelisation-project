@@ -1,0 +1,11 @@
+./strasgpt -m ~/Documents/gpt-models/Llama-3.2-1B/ -p "Once upon a time there were" -n 17 -t 4 -s 100
+
+Série
+Max memory used (RSS): 2.37 GB
+Prompt processing (prefill):    7 tokens in   9.347 s (0.748903 token/s)
+Token generation  (decode):    16 tokens in  26.234 s (0.609896 token/s)
+
+Parallel omp 
+Prompt processing (prefill):    7 tokens in   1.113 s (6.289308 token/s)
+Token generation  (decode):    16 tokens in   4.094 s (3.908158 token/s)
+mpirun -hostfile ~/partage/hosts.txt -n 4 --map-by ppr:1:node --bind-to numa ./v2omp_onepara -m ~/partage/model_zoo/Llama-3.2-3B/ -s 100 -p "Once upon a time there were a lot of events in  a small city of Strasbourg where people where coming to classse for idk any kind of thing to learn and be smart about even thought they are young and still very weak " -n 256 -t $OMP_CURRENT_THREADS
